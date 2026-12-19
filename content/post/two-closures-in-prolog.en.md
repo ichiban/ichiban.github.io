@@ -80,7 +80,7 @@ test(X, Y, Z) :-
 
 **Haemmerlé-Fages closure is so underrated.** It should be available everywhere and become the basis of the module systems for new implementations. It *is* the closure. ISO closure is useful, approachable, and widely accepted. It needs some renaming, though.
 
-What's great is that they work together fantastically. The original paper uses `apply(Closure, [Arg1, Arg2, ...])` for simplicity. In a real implementation, it should be `apply(Closure, Arg1, Arg2, ...)`.
+What's great is that **they work together fantastically**. The original paper uses `apply(Closure, [Arg1, Arg2, ...])` for simplicity. In a real implementation, it should be `apply(Closure, Arg1, Arg2, ...)`.
 
 Then, we can do something like `maplist(apply(C), In, Out)`- a normal metapredicate that takes a partial goal can take a closure as well.
 
