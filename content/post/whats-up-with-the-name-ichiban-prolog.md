@@ -1,6 +1,9 @@
 ---
 title: What's up with the name?
 date: 2026-11-02T00:00:00+09:00
+tags:
+  - Prolog
+  - Go
 ---
 
 When I started my project `ichiban/prolog`, I never imagined it to reach the Prolog community, let alone be mentioned alongside implementations like [Scryer Prolog](https://www.scryer.pl/), [Clausal Prolog](https://clausal.pl/), and [Flowlog](https://chen.cat/flowlog/).

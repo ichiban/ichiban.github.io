@@ -1,6 +1,9 @@
 ---
 title: Foreign predicate in v2
 date: 2026-11-04T01:00:00+09:00
+tags:
+  - Prolog
+  - Go
 ---
 
 `ichiban/prolog` v1 was built around ZIP and Go tricks.

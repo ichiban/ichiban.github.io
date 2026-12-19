@@ -5,7 +5,7 @@ date: 2017-01-08
 hero: "/json-edge-side-include/dan-burton-ukRioxowrhg-unsplash.jpg"
 tags:
   - Web
-  - Golang
+  - Go
   - Hypermedia
   - JSON
 authors:

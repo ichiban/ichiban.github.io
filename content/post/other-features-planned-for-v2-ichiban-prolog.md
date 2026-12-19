@@ -1,6 +1,9 @@
 ---
 title: Other features planned for v2
 date: 2026-11-05T00:00:00+09:00
+tags:
+  - Prolog
+  - Go
 ---
 
 In developing `ichiban/prolog` v2, I've been reimplementing the engine using BinWAM and redesigning the APIs for query and foreign predicates.

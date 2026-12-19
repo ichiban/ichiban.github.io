@@ -2,10 +2,10 @@
 title: How to parse string-or-number JSON in Golang
 author: Ichiban
 date: 2016-10-30
-keywords:
+tags:
   - Web
   - JSON
-  - Golang
+  - Go
 ---
 
 In this post, I'm going to explain how to parse JSON data with a field which can be either a string or number in Go.

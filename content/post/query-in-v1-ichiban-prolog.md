@@ -1,6 +1,9 @@
 ---
 title: Query in v1
 date: 2026-11-03T00:00:00+09:00
+tags:
+  - Prolog
+  - Go
 ---
 
 `ichiban/prolog` is a Go library and my experiment in placing Prolog into the Go ecosystem.

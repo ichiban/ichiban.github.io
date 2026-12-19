@@ -1,6 +1,9 @@
 ---
 title: Query in v2
 date: 2026-11-04T00:00:00+09:00
+tags:
+  - Prolog
+  - Go
 ---
 
 In v1, [I modeled my query API for `ichiban/prolog` after `database/sql`](/post/query-in-v1-ichiban-prolog/). As I'm working on v2, I'm experimenting with an improved query API with newer Go features.

@@ -1,6 +1,8 @@
 ---
 title: Scryer Prolog Meetup 2026
 date: 2026-11-01T00:00:00+09:00
+tags:
+  - Prolog
 ---
 
 On October 24th and 25th, 2026, I attended [Scryer Prolog Meetup 2026](https://www.digitalaustria.gv.at/wissenswertes/events/scryerprologmeetup2026) in Vienna, Austria. I gave a short talk on my project, `ichiban/prolog`, there on the last day. This post is the master post for the articles about technical details which I left out of my talk.
